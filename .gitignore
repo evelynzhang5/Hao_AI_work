@@ -1,0 +1,10 @@
+
+# Local profile downloads and timeline caches
+profile_download/
+*.sqlite.timeline-cache-*
+*.timeline-cache-*
+
+# Local agent / environment files
+.codex/
+.env
+.DS_Store
